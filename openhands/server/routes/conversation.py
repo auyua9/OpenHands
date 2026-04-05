@@ -93,7 +93,7 @@ async def get_remote_runtime_config(
 
     .. deprecated::
         This endpoint is deprecated. The config is now returned as part of
-        GET /api/v1/app-conversation/{conversation_id}. Use that endpoint instead.
+        ``GET /api/v1/app-conversations?ids={conversation_id}``. Use that endpoint instead.
 
     For V0 conversations: returns runtime_id and session_id from the runtime.
     For V1 conversations: returns sandbox_id as runtime_id and conversation_id as session_id.

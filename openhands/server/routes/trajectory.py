@@ -32,7 +32,7 @@ async def get_trajectory(
 
     .. deprecated::
         This endpoint is deprecated. Use the V1 endpoint
-        ``GET /app-conversation/{conversation_id}/download`` instead.
+        ``GET /api/v1/app-conversations/{conversation_id}/download`` instead.
 
     This function retrieves the current trajectory and returns it.
     Uses the local EventStore which reads events from the file store,
